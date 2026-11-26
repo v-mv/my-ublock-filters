@@ -1,7 +1,7 @@
 ! Title: Detoxer-2026 Filter List
 
 Creation Date - 25/04/2025
-Last Update - 06/11/2026
+Last Update - 26/11/2026
 
 Strictly made for Personal Use
 
@@ -190,8 +190,10 @@ app.notion.com##.notion-ai-button.x1ypdohk.x1b7c0jy.x87ps6o
 ! 3 Oct 2026 https://Outlook.live.com
 outlook.live.com###owaBuyMicrosoft365Btn_container
 outlook.live.com,outlook.office.com,outlook.office365.com##div:has(> button[aria-label="Rewards"])
+outlook.live.com##.f1m7nsj4.fksc0bp.f10pi13n.f1a3p1vp.f1ft4266.f14t3ns0.f1hg901r.f14rr82x.fxugw4r.ff3tqh0.f1hr7we4.___1xe9qn5
 ||rewards.bing.com^
 ||bing.com^
+||copilot.microsoft.com^
 
 ! 8 Oct 2026 https://mail.aol.com
 mail.aol.com##.bg-sidebar-background.overscroll-y-contain.overflow-y-auto.flex-col.flex-1.min-h-0.flex
