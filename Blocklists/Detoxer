@@ -15,6 +15,12 @@ github.com##div.BorderGrid-row:nth-of-type(3)
 gemini.google.com##.capabilities-disclaimer
 gemini.google.com##gem-button[fonticonname="download"]
 gemini.google.com##suggestion-block
+||appsgenaiserver-pa.clients6.google.com^
+||ogads-pa.clients6.google.com^
+||kidsmanagement-pa.googleapis.com^
+||clientservices.googleapis.com^
+||peoplestackwebexperiments-pa.clients6.google.com^
+||taskassist-pa.clients6.google.com^
 
 ! Feb 18, 2026 https://www.csirnetphysics.in
 www.csirnetphysics.in##.popup-overlay
@@ -167,6 +173,7 @@ reddit.com##a#advertise-button
 reddit.com##a[href="/drafts"]
 reddit.com##div:has(> span span games-section-badge-wrapper)
 www.reddit.com##hr.border-neutral-border-weak.my-sm.w-100:nth-of-type(1)
+||matrix.redditspace.com^
 
 ! Main AI Overview
 ||www.google.*/async/folsrch$xhr,domain=www.google.*
@@ -195,6 +202,11 @@ outlook.live.com,outlook.office.com,outlook.office365.com##div[data-app-section=
 ||copilot.microsoft.com^
 ||copilot.ai^
 ||copilot.com^
+||production-copilot-host-westus.webpubsub.azure.com^
+||graph.microsoft.com^
+||loki.delve.office.com^
+||res-1.cdn.office.net^
+
 
 ! 8 Oct 2026 https://mail.aol.com
 mail.aol.com##.bg-sidebar-background.overscroll-y-contain.overflow-y-auto.flex-col.flex-1.min-h-0.flex
@@ -231,3 +243,9 @@ www.google.com##[jsaction="navigationrail.askMaps"]
 
 ! Nov 28, 2026 https://freedium-mirror.cfd
 freedium-mirror.cfd##.svelte-nbs0zk.group.toaster > li
+
+! Dec 2, 2026 Brave.com
+||variations.brave.com^
+
+! Dec 2, 2026 Morphe.com
+||analytics.morphe-patches.software^^
