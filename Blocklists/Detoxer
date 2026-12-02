@@ -16,7 +16,6 @@ gemini.google.com##.capabilities-disclaimer
 gemini.google.com##gem-button[fonticonname="download"]
 gemini.google.com##suggestion-block
 ||appsgenaiserver-pa.clients6.google.com^
-||ogads-pa.clients6.google.com^
 ||kidsmanagement-pa.googleapis.com^
 ||clientservices.googleapis.com^
 ||peoplestackwebexperiments-pa.clients6.google.com^
@@ -243,9 +242,6 @@ www.google.com##[jsaction="navigationrail.askMaps"]
 
 ! Nov 28, 2026 https://freedium-mirror.cfd
 freedium-mirror.cfd##.svelte-nbs0zk.group.toaster > li
-
-! Dec 2, 2026 Brave.com
-||variations.brave.com^
 
 ! Dec 2, 2026 Morphe.com
 ||analytics.morphe-patches.software^
