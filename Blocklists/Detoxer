@@ -173,6 +173,9 @@ reddit.com##a[href="/drafts"]
 reddit.com##div:has(> span span games-section-badge-wrapper)
 www.reddit.com##hr.border-neutral-border-weak.my-sm.w-100:nth-of-type(1)
 ||matrix.redditspace.com^
+||webview.devvit.net^
+||devvit.net^
+||mindtheword-glwm8a-0-1-1-webview.devvit.net^
 
 ! Main AI Overview
 ||www.google.*/async/folsrch$xhr,domain=www.google.*
@@ -187,6 +190,7 @@ www.google.*##.ULSxyf:has(> .MjjYud > .Wm5I1e.SePcAf[data-tma="80"] [data-attnms
 x.com##+js(trusted-click-element, [aria-label="Home timeline"]:has(>div:last-child>section>[aria-label="Timeline: Your Home Timeline"])>div:first-child [role="tablist"]>div:nth-of-type(2)>[aria-selected="false"])
 ! TwitterX - Hide the first tab button (checks for buttons without links - potential breakages?)
 x.com##[aria-label="Home timeline"]>div:first-child [role="tablist"]>div:first-child:not(:has([href]))
+||analytics.twitter.com^
 
 ! 1 Sept 2026 https://www.remnote.com
 remnote.com##[data-test="Menu Label: Upgrade to Pro With Free Months"]
@@ -240,8 +244,13 @@ www.google.com##.AJqepd:has([jsaction="settings.askGemini"])
 ! "Ask Maps" button in fixed sidebar
 www.google.com##[jsaction="navigationrail.askMaps"]
 
+
+
 ! Nov 28, 2026 https://freedium-mirror.cfd
 freedium-mirror.cfd##.svelte-nbs0zk.group.toaster > li
 
 ! Dec 2, 2026 Morphe.com
 ||analytics.morphe-patches.software^
+
+! Dec 2, 2026 https://zoho.in
+||logsapi.zoho.in^
