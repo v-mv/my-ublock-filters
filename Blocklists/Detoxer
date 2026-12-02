@@ -1,7 +1,7 @@
 ! Title: Detoxer-2026 Filter List
 
 Creation Date - 25/04/2025
-Last Update - 26/11/2026
+Last Update - 02/12/2026
 
 Strictly made for Personal Use
 
@@ -9,6 +9,7 @@ Strictly made for Personal Use
 github.com##ul.list-style-none > .d-flex.mb-2
 github.com##.mt-3.text-small > [href="/sponsors"]
 github.com##div.BorderGrid-row:nth-of-type(3)
+||githubcopilot.com^
 
 ! 26 Oct 2026 https://gemini.google.com
 gemini.google.com##.capabilities-disclaimer
@@ -184,16 +185,16 @@ x.com##[aria-label="Home timeline"]>div:first-child [role="tablist"]>div:first-c
 ! 1 Sept 2026 https://www.remnote.com
 remnote.com##[data-test="Menu Label: Upgrade to Pro With Free Months"]
 
-! 2 Oct 2026 https://app.notion.com
-app.notion.com##.notion-ai-button.x1ypdohk.x1b7c0jy.x87ps6o
-
 ! 3 Oct 2026 https://Outlook.live.com
 outlook.live.com###owaBuyMicrosoft365Btn_container
 outlook.live.com,outlook.office.com,outlook.office365.com##div:has(> button[aria-label="Rewards"])
-outlook.live.com##.f1m7nsj4.fksc0bp.f10pi13n.f1a3p1vp.f1ft4266.f14t3ns0.f1hg901r.f14rr82x.fxugw4r.ff3tqh0.f1hr7we4.___1xe9qn5
+outlook.live.com,outlook.office.com,outlook.office365.com##div[role="navigation"][aria-label="left-rail-appbar"]:upward(1)
+outlook.live.com,outlook.office.com,outlook.office365.com##div[data-app-section="CopilotDabRibbon"]:style(display: none !important; width: 0 !important; margin: 0 !important; padding: 0 !important;)
 ||rewards.bing.com^
 ||bing.com^
 ||copilot.microsoft.com^
+||copilot.ai^
+||copilot.com^
 
 ! 8 Oct 2026 https://mail.aol.com
 mail.aol.com##.bg-sidebar-background.overscroll-y-contain.overflow-y-auto.flex-col.flex-1.min-h-0.flex
@@ -227,3 +228,6 @@ www.google.com##.KNfEk.Rqu0ae.aUjao:has(.F5iire)
 www.google.com##.AJqepd:has([jsaction="settings.askGemini"])
 ! "Ask Maps" button in fixed sidebar
 www.google.com##[jsaction="navigationrail.askMaps"]
+
+! Nov 28, 2026 https://freedium-mirror.cfd
+freedium-mirror.cfd##.svelte-nbs0zk.group.toaster > li
