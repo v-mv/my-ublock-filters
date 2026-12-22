@@ -1,7 +1,7 @@
-! Title: Detoxer-2026 Filter List
+! Title: Detoxer-2027 Filter List
 
 Creation Date - 25/04/2025
-Last Update - 02/12/2026
+Last Update - 22/12/2026
 
 Strictly made for Personal Use
 
@@ -15,6 +15,7 @@ github.com##div.BorderGrid-row:nth-of-type(3)
 gemini.google.com##.capabilities-disclaimer
 gemini.google.com##gem-button[fonticonname="download"]
 gemini.google.com##suggestion-block
+gemini.google.com##button[jslog^="378411;"]
 ||appsgenaiserver-pa.clients6.google.com^
 ||kidsmanagement-pa.googleapis.com^
 ||clientservices.googleapis.com^
@@ -118,10 +119,13 @@ www.youtube.com##ytd-watch-next-secondary-results-renderer.ytd-watch-flexy.style
 
 ! 8 May 2026 https://workdrive.zoho.in
 workdrive.zoho.in##.zwd-marginless.zwd-circular.zwd-borderless.zwd-fluid.zwd-basic.zwd-small.zwd-medium.zwd-blue.zwd-button.zwd-ui
+||logsapi.zoho.in^
 
 ! 5 May 2026 https://app.box.com
 app.box.com##.OnlineSalesCTA.header-online-sales-cta
 app.box.com##div.bp_dropdown_menu_module_ellipsis--87dd4-EUA.bp_dropdown_menu_module_item--87dd4-EUA:nth-of-type(3)
+||client-log.box.com^
+||pendo-data-prod.box.com^
 
 ! 19 Jun 2026 https://www.youtube.com 
 ! "Ask" button below video
@@ -133,13 +137,12 @@ mail.google.com##.lRwCV
 ! Header - Ask Gemini icon
 mail.google.com##.Zmxtcf
 
-! 30 Aug 2026 https://claude.ai
-claude.ai##.pointer-events-none.justify-center.items-center.h-12.w-full.flex
-claude.ai##.mr-0\.5.ml-auto.font-small.rounded-3xl.py-px.px-1\.5.text-accent.border-border-400.border-0\.5
-claude.ai##.items-center.shrink-0.flex.ml-auto.df-footer-aux
-claude.ai##.text-muted.whitespace-nowrap.min-w-0.df-footer-suffix-text
-claude.ai###base-ui-_r_82_
-claude.ai##.underline-offset-2.hover\:underline
+! 22 Dec 2026 https://claude.ai
+claude.ai##p:has(a[href="/upgrade?from=header_pill_plans"])
+claude.ai##bdi:has-text(/^Free$/):upward(1)
+claude.ai##a[data-disclaimer="true"]
+claude.ai##div[role="radiogroup"][aria-label="Surface"]
+||s-cdn.anthropic.com^
 
 ! 30 Aug 2026 https://mail.proton.me
 mail.proton.me##.relative.mb-4.mx-4.shadow-norm.border-weak.border.rounded-lg.flex-none.flex.group-hover-opacity-container.tip-box
@@ -192,9 +195,6 @@ x.com##+js(trusted-click-element, [aria-label="Home timeline"]:has(>div:last-chi
 x.com##[aria-label="Home timeline"]>div:first-child [role="tablist"]>div:first-child:not(:has([href]))
 ||analytics.twitter.com^
 
-! 1 Sept 2026 https://www.remnote.com
-remnote.com##[data-test="Menu Label: Upgrade to Pro With Free Months"]
-
 ! 3 Oct 2026 https://Outlook.live.com
 outlook.live.com###owaBuyMicrosoft365Btn_container
 outlook.live.com,outlook.office.com,outlook.office365.com##div:has(> button[aria-label="Rewards"])
@@ -210,7 +210,6 @@ outlook.live.com,outlook.office.com,outlook.office365.com##div[data-app-section=
 ||loki.delve.office.com^
 ||res-1.cdn.office.net^
 
-
 ! 8 Oct 2026 https://mail.aol.com
 mail.aol.com##.bg-sidebar-background.overscroll-y-contain.overflow-y-auto.flex-col.flex-1.min-h-0.flex
 mail.aol.com##button[data-test-id="right-rail-hidead-btn"]
@@ -218,6 +217,7 @@ mail.aol.com##a.gap-inline-sm.items-center.flex.hover\:text-settings-navigation-
 mail.aol.com##.pt-grid-1
 mail.aol.com##.pr-\[32px\].gap-inset-xxl.items-center.shrink-0.flex.ml-auto > .no-underline.text-inherit.rounded-sm.group.items-center.flex
 mail.aol.com##.no-underline.text-inherit.rounded-sm.group.py-\[1px\].px-\[6px\].gap-inline-xxs.items-center.flex
+||cmp.aol.com^
 
 ! 12 Oct 2026 https://chatgpt.com
 chatgpt.com##.px-2.mb-3\.5.mt-1.col-span-full
@@ -244,13 +244,16 @@ www.google.com##.AJqepd:has([jsaction="settings.askGemini"])
 ! "Ask Maps" button in fixed sidebar
 www.google.com##[jsaction="navigationrail.askMaps"]
 
-
-
-! Nov 28, 2026 https://freedium-mirror.cfd
-freedium-mirror.cfd##.svelte-nbs0zk.group.toaster > li
-
 ! Dec 2, 2026 Morphe.com
 ||analytics.morphe-patches.software^
 
-! Dec 2, 2026 https://zoho.in
-||logsapi.zoho.in^
+! Dec 21, 2026 https://app.astermail.org
+app.astermail.org##.ms-1.\!px-5.\!font-medium.\!text-\[14px\].\!rounded-\[var\(--aster-radius-control\)\].\!h-9.sm\:inline-flex.hidden.aster_btn_sm.aster_btn_depth.aster_btn
+app.astermail.org##.\@max-\[26rem\]\:hidden.text-txt-muted.gap-2.justify-center.items-center.flex
+
+! Dec 22, 2026 Miscellaneous
+||sentry.io^
+||apple.com^
+||cookielaw.org^
+||launchdarkly.com^
+||cdn.pendo.io^
