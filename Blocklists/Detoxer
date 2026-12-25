@@ -1,7 +1,7 @@
 ! Title: Detoxer-2027 Filter List
 
 Creation Date - 25/04/2025
-Last Update - 22/12/2026
+Last Update - 25/12/2026
 
 Strictly made for Personal Use
 
@@ -189,11 +189,36 @@ www.google.*##.YNk70c.EjQTId:has(+ div [data-attnms]) #oFNiHe:empty
 ! * Blank space when in middle of search results (Ex: https://www.google.com/search?q=stevo%27s+genai+blocklist)
 www.google.*##.ULSxyf:has(> .MjjYud > .Wm5I1e.SePcAf[data-tma="80"] [data-attnms])
 
-! TwitterX - Auto-select "Following" Feed (Requires enabling: "Allow custom filters requiring trust")
-x.com##+js(trusted-click-element, [aria-label="Home timeline"]:has(>div:last-child>section>[aria-label="Timeline: Your Home Timeline"])>div:first-child [role="tablist"]>div:nth-of-type(2)>[aria-selected="false"])
-! TwitterX - Hide the first tab button (checks for buttons without links - potential breakages?)
-x.com##[aria-label="Home timeline"]>div:first-child [role="tablist"]>div:first-child:not(:has([href]))
+! -- https://x.com/home
+x.com##button[data-pinned-timeline="for-you"]:style(display: none !important;)
+! Sidebar - Grok
+x.com##nav > [href="/i/grok"]
+! Compose post - Grok
+x.com##[data-testid="grokImgGen"]
+! Floating Grok chat button in bottom right
+x.com##div[data-slot="xds-dock-window"]:has([aria-label="Expand Grok"]):style(display: none !important;)
+! - Promos
+! Top of home feed - Promos for Grok
+x.com##[data-testid="cellInnerDiv"]:has([data-testid="inlinePrompt-primaryAction"] > [href^="https://grok.com/"])
+x.com##[data-testid="cellInnerDiv"]:has([data-testid="inlinePrompt-primaryAction"] > [href^="https://grok.com/"]) + [data-testid="cellInnerDiv"]:has(.r-gu4em3:empty)
+x.com##[data-testid="cellInnerDiv"]:has([data-testid="inlinePrompt-primaryAction"] > [href^="https://x.ai/"])
+x.com##[data-testid="cellInnerDiv"]:has([data-testid="inlinePrompt-primaryAction"] > [href^="https://x.ai/"]) + [data-testid="cellInnerDiv"]:has(.r-gu4em3:empty)
+x.com##[data-testid="cellInnerDiv"]:has([data-testid="inlinePrompt-primaryAction"] > [href^="/i/premium_sign_up?referring_page=grok-bot-offer"])
+x.com##[data-testid="cellInnerDiv"]:has([data-testid="inlinePrompt-primaryAction"] > [href^="/i/premium_sign_up?referring_page=grok-bot-offer"]) + [data-testid="cellInnerDiv"]:has(.r-gu4em3:empty)
+
+! Right sidebar - Grok promos
+x.com##aside[aria-label="Get Grok Bot with X Premium"]
+x.com##.css-175oi2r:has(> .r-kemksi.r-1ifxtd0 > aside > [href="https://grok.com/imagine?referring_page=home_sidebar_grok_promo"])
+x.com##.css-g5y9jx.r-kemksi.r-1kqtdi0.r-1867qdf.r-1phboty.r-rs99b7.r-1ifxtd0.r-1udh08x:has(> aside [href^="https://grok.com/"])
+
+! Dec 25, 2026 https://x.com
+x.com##section.has-\[\[data-sidebar-fill\]\]\:flex-col.has-\[\[data-sidebar-fill\]\]\:flex-1.has-\[\[data-sidebar-fill\]\]\:min-h-0.has-\[\[data-sidebar-fill\]\]\:flex.xds-layout\:bg-none.xds-layout\:bg-transparent.xds-layout\:border-fg-alpha-08.xds-layout\:rounded-lg.to-black\/4.via-70\%.via-transparent.from-30\%.from-white\/6.bg-origin-border.bg-linear-to-br.bg-primary.border-fg-alpha-06.border.rounded-2xl.overflow-hidden:nth-of-type(1)
+x.com##.xl\:data-open\:w-\[400px\].data-open\:w-\[350px\].data-open\:min-h-0.data-open\:h-\[530px\].data-closed\:corner-round.data-closed\:rounded-\[26px\].data-closed\:shrink-0.data-closed\:min-h-0.data-closed\:size-\[52px\].motion-reduce\:transition-none.\[interpolate-size\:allow-keywords\].ease-in-out.duration-200.transition-\[width\,height\,min-height\,border-radius\].after\:\[corner-shape\:inherit\].after\:border.after\:rounded-\[inherit\].after\:inset-0.after\:absolute.after\:pointer-events-none.after\:border-normal.rounded-md.overflow-hidden.justify-end.items-end.flex-col.max-w-full.flex.relative.shadow-popup.bg-modal
+x.com##.pb-3.pt-3.px-4.gap-3.flex-col.flex
+x.com##.has-\[\[data-who-to-follow\]\:empty\]\:hidden.has-\[\[data-sidebar-fill\]\]\:flex-col.has-\[\[data-sidebar-fill\]\]\:flex-1.has-\[\[data-sidebar-fill\]\]\:min-h-0.has-\[\[data-sidebar-fill\]\]\:flex.xds-layout\:bg-none.xds-layout\:bg-transparent.xds-layout\:border-fg-alpha-08.xds-layout\:rounded-lg.to-black\/4.via-70\%.via-transparent.from-30\%.from-white\/6.bg-origin-border.bg-linear-to-br.bg-primary.border-fg-alpha-06.border.rounded-2xl.overflow-hidden
 ||analytics.twitter.com^
+||syndication.twitter.com^
+||grok.com^
 
 ! 3 Oct 2026 https://Outlook.live.com
 outlook.live.com###owaBuyMicrosoft365Btn_container
@@ -248,12 +273,19 @@ www.google.com##[jsaction="navigationrail.askMaps"]
 ||analytics.morphe-patches.software^
 
 ! Dec 21, 2026 https://app.astermail.org
-app.astermail.org##.ms-1.\!px-5.\!font-medium.\!text-\[14px\].\!rounded-\[var\(--aster-radius-control\)\].\!h-9.sm\:inline-flex.hidden.aster_btn_sm.aster_btn_depth.aster_btn
 app.astermail.org##.\@max-\[26rem\]\:hidden.text-txt-muted.gap-2.justify-center.items-center.flex
+app.astermail.org##.sm\:me-2.me-1.\!px-5.\!font-medium.\!text-\[14px\].\!rounded-\[var\(--aster-radius-control\)\].\!h-9.sm\:inline-flex.hidden.aster_btn_sm.aster_btn_depth.aster_btn
 
 ! Dec 22, 2026 Miscellaneous
 ||sentry.io^
+||ingest.us.sentry.io^
 ||apple.com^
 ||cookielaw.org^
 ||launchdarkly.com^
 ||cdn.pendo.io^
+||cursor.com^
+||support.x.com^
+||x.ai^
+||grokipedia.com^
+||spacexsi.com^
+||analytics.archive.org^
